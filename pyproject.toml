@@ -1,0 +1,34 @@
+[build-system]
+requires = ["hatchling>=1.24"]
+build-backend = "hatchling.build"
+
+[project]
+name = "domaintrips"
+version = "0.1.0"
+description = "Official Python client for the DomainTrips API: WHOIS, DNS, SSL, email, security and SEO checks for any domain."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [{ name = "DomainTrips", email = "support@domaintrips.com" }]
+keywords = ["domaintrips", "whois", "dns", "ssl", "security headers", "seo", "domain", "api"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Topic :: Internet :: Name Service (DNS)",
+  "Topic :: Security",
+  "Topic :: System :: Monitoring",
+  "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://domaintrips.com"
+Documentation = "https://domaintrips.com/docs"
+Source = "https://github.com/DomainTrips/domaintrips-python"
+Issues = "https://github.com/DomainTrips/domaintrips-python/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/domaintrips"]
